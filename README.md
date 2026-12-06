@@ -1,8 +1,8 @@
 # 6 December 2026 — The World in One Day
 
-[![news-image-20261206](https://make.fun/bounty/news-image-20261206/badge.svg)](https://make.fun/bounty/news-image-20261206)
-[![rank](https://make.fun/bounty/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
-[![reward](https://make.fun/bounty/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/riskiozora12/makefun-news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/riskiozora12/makefun-news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 A newspaper front page that sums up Sunday 6 December 2026 in one image:
 43 dated stories across 25+ regions, led by the Reko Diq mine attack in
